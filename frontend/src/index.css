@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: All-Fonts;
+  src: url(../public/quickstep/Quickstep.ttf);
+}
+
+@layer base {
+  body {
+    @apply bg-white text-gray-900;
+  }
+}
+
+@layer utilities {
+  .gradient-text {
+    @apply text-gray-800;
+  }
+}
+
+html{
+  font-family: All-Fonts !important;
+
+  && p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+}
